@@ -4,7 +4,7 @@
   "name": "unifi",
   "root": "/unifi",
   "semver": {
-    "version": "10.6.109"
+    "version": "10.6.111"
   },
   "readme": {
     "description": "run Unifi Controller rootless.",
