@@ -9,7 +9,7 @@ x-lockdown: &lockdown
 
 services:
   controller:
-    image: "11notes/unifi:10.6.109"
+    image: "11notes/unifi:10.6.111"
     <<: *lockdown
     environment:
       TZ: "Europe/Zurich"
